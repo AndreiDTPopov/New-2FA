@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Вход в систему</title>
+    <style>
+        body { font-family: Arial; display: flex; justify-content: center; background: #f4f4f4; padding-top: 50px; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); width: 300px; }
+        input { width: 100%; margin-bottom: 10px; padding: 8px; box-sizing: border-box; }
+        button { width: 100%; background: #0088cc; color: white; border: none; padding: 10px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Шаг 1: Вход</h2>
+        <form action="/login" method="post">
+            <input type="text" name="login" placeholder="Логин (admin)" required>
+            <input type="password" name="password" placeholder="Пароль (123)" required>
+            <input type="text" name="chat_id" placeholder="Ваш Telegram ID" required>
+            <button type="submit">Получить код в ТГ</button>
+        </form>
+        <p style="font-size: 0.8em; color: gray;">Узнать свой ID можно у бота, написав ему /start</p>
+    </div>
+</body>
+</html>

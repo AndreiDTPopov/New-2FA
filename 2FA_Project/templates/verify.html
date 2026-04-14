@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Подтверждение</title>
+    <style>
+        body { font-family: Arial; display: flex; justify-content: center; background: #eef; padding-top: 50px; }
+        .card { background: white; padding: 20px; border-radius: 8px; width: 300px; text-align: center; }
+        input { width: 100%; margin: 10px 0; padding: 8px; box-sizing: border-box; }
+        button { width: 100%; background: #28a745; color: white; border: none; padding: 10px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Шаг 2: 2FA</h2>
+        <p>Код отправлен в ваш Telegram!</p>
+        <form action="/check" method="post">
+            <input type="hidden" name="chat_id" value="{{ chat_id }}">
+            <input type="text" name="code" placeholder="Введите 4 цифры" required>
+            <button type="submit">Войти в систему</button>
+        </form>
+    </div>
+</body>
+</html>
